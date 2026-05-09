@@ -4,7 +4,7 @@
 
 [![适合新手](https://img.shields.io/badge/%E9%80%82%E5%90%88-%E9%9B%B6%E5%9F%BA%E7%A1%80-brightgreen)](#从这里开始)
 [![内容类型](https://img.shields.io/badge/%E5%86%85%E5%AE%B9-%E6%95%99%E7%A8%8B%2B%E7%BB%83%E4%B9%A0%2B%E6%A8%A1%E6%9D%BF-blue)](docs/README.md)
-[![项目定位](https://img.shields.io/badge/%E5%AE%9A%E4%BD%8D-Dify%20AI%20App%20Guide-orange)](#为什么值得收藏)
+[![项目定位](https://img.shields.io/badge/%E5%AE%9A%E4%BD%8D-Dify%20AI%20App%20Guide-orange)](#你可以直接拿走什么)
 [![License: MIT](https://img.shields.io/badge/License-MIT-black.svg)](LICENSE)
 
 ## 这个仓库解决什么问题
@@ -36,14 +36,30 @@
 - [docs/chapters/08-agent-和工具调用.md](docs/chapters/08-agent-和工具调用.md)：Agent、工具和多步任务。
 - [docs/chapters/10-api-发布和集成.md](docs/chapters/10-api-发布和集成.md)：把 Dify 应用接入网站、系统或自动化流程。
 
-## 为什么值得收藏
+## 你可以直接拿走什么
 
-- **按真实学习路径组织**：不是零散笔记，而是从概念、操作、案例、调试到上线的完整路线。
-- **每章都有交付物**：你读完不是“知道了”，而是能做出一个应用、一个模板或一个可复用流程。
-- **包含速查表和模板**：适合反复查阅，不需要每次重新翻官方文档。
-- **面向实际使用场景**：客服机器人、知识库问答、内容生成、数据处理、自动化审批、内部助手等。
-- **强调判断标准**：不仅告诉你怎么做，还告诉你为什么这样做、什么时候不要这样做。
-- **适合团队使用**：包含项目标准、内容矩阵、贡献指南和维护清单，方便持续扩展。
+如果你正在做 Dify 项目，可以直接从下面这些内容开始用：
+
+| 你现在遇到的问题 | 直接看这里 | 能拿到什么 |
+| --- | --- | --- |
+| 不知道先建哪种应用 | [应用类型选择](docs/chapters/02-应用类型选择.md) | Chatflow、Workflow、Agent 的选择标准 |
+| 想快速做出第一个应用 | [30 分钟入门](START_HERE.md) | 一个可测试的资料问答助手 |
+| 知识库回答不准 | [知识库 RAG](docs/chapters/06-知识库-rag.md) + [RAG 清单](cheatsheets/rag-checklist.md) | 文档整理、知识库描述、检索调试方法 |
+| 工作流节点越做越乱 | [Workflow 工作流](docs/chapters/07-workflow-工作流.md) + [节点清单](cheatsheets/workflow-node-checklist.md) | 节点拆分、变量传递、错误分支设计 |
+| 想做能调用工具的助手 | [Agent 和工具调用](docs/chapters/08-agent-和工具调用.md) | 工具边界、调用规则、迭代次数控制 |
+| 想把 Demo 交付给别人 | [API 发布和集成](docs/chapters/10-api-发布和集成.md) + [生产检查清单](docs/reference/production-checklist.md) | 发布、API、安全、成本和上线检查 |
+
+## 学完之后能做什么
+
+这个仓库不是只整理菜单位置，而是围绕“做出可用 AI 应用”组织内容。按路线学完后，你应该能完成这些事情：
+
+- 做一个能明确拒答的资料问答助手。
+- 为公司 FAQ、产品文档、课程资料搭建知识库。
+- 设计一个输入清楚、节点职责单一的 Workflow。
+- 判断一个需求该用 Chatflow、Workflow 还是 Agent。
+- 写出有边界、有格式、有变量的 Prompt。
+- 把 Dify 应用发布成 Web App 或 API。
+- 自部署 Dify，并知道上线前要检查哪些风险。
 
 ## 内容地图
 
@@ -127,13 +143,10 @@
 - [docs/project-standard.md](docs/project-standard.md)
 - [docs/content-matrix.md](docs/content-matrix.md)
 
-## Star 建议
-
-如果这个仓库帮你少走弯路，可以点 Star 收藏。后续会继续补充：
+## 后续会补充
 
 - 更多中文实战案例。
 - 可导入的 Dify DSL 示例。
 - 不同行业知识库模板。
 - 自部署安全和监控专题。
 - Dify + API + 自动化平台集成案例。
-
